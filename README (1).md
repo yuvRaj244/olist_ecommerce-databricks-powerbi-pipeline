@@ -32,7 +32,7 @@
 
 **Data Model (ERD):**
 
-*[Insert Model View screenshot here]*
+![Schema](power%20bi/schema.png)
 
 The model is structured as a fact constellation. Two fact tables, `Fact_Order_Items` and `Fact_Order_Reviews`, sit at two different grains and share the `Dim_Date` and `Dim_Customer` dimensions. This structure was chosen because combining both fact tables into a single table would have caused row duplication, since one order can contain several line items but typically has only one review.
 
