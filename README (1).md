@@ -42,15 +42,15 @@ The model is structured as a fact constellation. Two fact tables, `Fact_Order_It
 
 **Executive Summary**
 
-*[Insert Executive Summary page screenshot here]*
+![Executive Summary](power%20bi/executive_summary.png)
 
 **Deep-Dive Analytical Page**
 
-*[Insert Deep-Dive page screenshot here]*
+![Analysis](power%20bi/analysis.png)
 
 **Seller Detail (Drillthrough)**
 
-*[Insert Seller Detail page screenshot here]*
+![Seller Detail Drilldown](power%20bi/drilldown.png)
 
 ---
 
