@@ -1,0 +1,42 @@
+{
+    "name": "Brazil Warm Tones",
+    "dataColors": [
+        "#E3B23C",
+        "#2F7A4F",
+        "#C1502E",
+        "#8C8477",
+        "#4A7A8C",
+        "#B8860B",
+        "#6B4226",
+        "#A9A18C"
+    ],
+    "background": "#FAF7F2",
+    "foreground": "#2B2420",
+    "tableAccent": "#E3B23C",
+    "good": "#2F7A4F",
+    "neutral": "#E3B23C",
+    "bad": "#C1502E",
+    "maximum": "#2F7A4F",
+    "center": "#E3B23C",
+    "minimum": "#C1502E",
+    "visualStyles": {
+        "*": {
+            "*": {
+                "background": [
+                    {
+                        "show": true,
+                        "color": { "solid": { "color": "#FFFFFF" } },
+                        "transparency": 0
+                    }
+                ],
+                "border": [
+                    {
+                        "show": true,
+                        "color": { "solid": { "color": "#E5DED2" } },
+                        "radius": 6
+                    }
+                ]
+            }
+        }
+    }
+}
